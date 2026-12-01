@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            background-color: aquamarine;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            width: 100%;
+            height: 100%;
+        }
+        .ball{
+            width:100px;
+            height: 100px;
+            background-color: gold;
+            border-radius: 50%;
+            /* animation name duration timing-function delay iteration-count direction*/
+            animation-name:bounce;
+            animation-duration: 5s;
+            animation-delay: 3s;
+            animation-iteration-count: infinite;
+            animation-direction: normal;
+            animation-play-state:paused;
+            /* animation-timing-function: linear; */
+        }
+        @keyframes  bounce{
+            0%{
+                /* start */
+                transform:translate(0px,0px);
+            }
+            25%{
+                
+                transform:translate(200px,400px);
+                /* background-color: brown; */
+            }
+            50%{
+                transform: translate(400px,0px);
+            }
+            75%{
+                transform: translate(600px,400px);
+            }
+            100%{
+                transform: translate(0,0);
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <h1>animation-play-button</h1>
+    <button id="play">play</button>
+    <button id="pause">pause</button>
+      <hr>
+    <div class="ball"></div>
+    <script>
+        var paly=document.getElementById("play")
+        var pause=document.getElementById("pause")
+        var ball=document.getElementById("ball")
+
+        play.onClick=function(){
+            ball.style.animationPlayState="running";
+
+        }
+        pause.onClick=function(){
+            ball.style.animationPlayState="paused"
+        }
+
+    </script>
+</body>
+</html>

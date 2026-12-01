@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            width:50%;
+            padding: 10px;
+            margin:10px;
+            background-color: brown;
+            color:aliceblue;
+            transition: all 4s;
+
+        }
+        p:hover{
+            width:20%;
+        }
+        .text1 {transition-timing-function: ease;}
+        .text2 {transition-timing-function: ease-in;}
+        .text3 {transition-timing-function: ease-out;}
+        .text4 {transition-timing-function: ease-in-out;}
+        .text5 {transition-timing-function: linear;}
+        .text6 {transition-timing-function: steps(4);}
+        .text7 {transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);}
+
+
+
+    </style>
+</head>
+<body>
+    <h1>transition</h1>
+    <!-- transition,transition-delay,transition-timing-function,transition-duration -->
+     <div class="container">
+     <p class="text1">yuojc</p>
+     <p class="text2">yuojc</p>
+     <p class="text3">yuojc</p>
+     <p class="text4">yuojc</p>
+     <p class="text5">yuojc</p>
+     <p class="text6">yuojc</p>
+     <p class="text7">yuojc</p>
+ 
+     </div>
+</body>
+</html>

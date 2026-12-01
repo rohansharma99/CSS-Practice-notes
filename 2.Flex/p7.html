@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            height:100%;
+            width:100%;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        .container{
+            width:80%;
+            margin:0 auto;
+            padding:20px;
+
+        }
+        .container .header{
+            text-align:center;
+            padding:20px;
+
+        }
+        .container .header h1{
+            font-size:2.5rem;
+            margin: bottom 10px;
+            color:teal;
+        }
+        .row{
+            display:flex;
+            flex-wrap: wrap;
+            padding:0px 10px;
+        }
+        .col{
+            flex:20%;
+            max-width:30%;
+            margin:5px;
+            padding:0px 5px;
+            background-color: aquamarine;
+            height:150px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Image Gallery</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam, reiciendis corporis debitis blanditiis saepe earum fugiat. Natus nemo dolores esse veritatis ullam, fugiat vitae labore sint quas voluptas, a illum.
+            Aut ipsa amet ducimus odio aperiam nesciunt in placeat, natus maxime error adipisci iusto consequuntur ipsam vero molestias aliquid non cupiditate dignissimos dolor quo fugiat dolores est itaque. Delectus, voluptatibus!
+            Aperiam quod distinctio facilis minima? Obcaecati enim culpa in odit autem? Quis dolore sapiente ullam repellat doloribus illo aut molestiae. Est reprehenderit eligendi iste labore odio ab autem ipsam tempora!</p>
+        </div>
+        <div class="row">
+            <div class="col">coloum-1</div>
+            <div class="col">coloum-2</div>
+            <div class="col">coloum-3</div>
+            <div class="col">coloum-4</div>
+
+        </div>
+        <div class="row">
+            <div class="col">box-1</div>
+            <div class="col">box-2</div>
+            <div class="col">box-3</div>
+        </div>
+    </div>
+</body>
+</html>

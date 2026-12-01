@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            width:100%;
+            height:100%;
+            padding:0;
+            margin:0;
+            display: grid;
+            grid-template-areas: "toph toph toph"
+                                 "lside blk rside"
+                                  "foot foot foot";
+            grid-template-rows: 10px auto 50px;
+            grid-template-columns: 200px auto 200px;
+        }
+        .heading{
+            background-color: teal;
+            grid-area:toph;
+
+        }
+        .foot{
+            background-color: black;
+
+
+            
+            grid-area: foot;
+            text-align: center;
+            color: aliceblue;
+        }
+        .left, .right{
+            background-color: brown;
+            padding:20px;
+        }
+        .left{grid-area:lside;}
+        .right{grid-area: rside;}
+        .container{grid-area:blk}
+       
+    </style>
+</head>
+<body>
+    <header class="heading">
+        <h3>header section</h3>
+    </header>
+    <aside class="left">
+        <p>left side</p>
+    </aside>
+    <div class="container">
+        <h2>body section</h2>
+    </div>
+    <aside class="right">
+        <p>Right side</p>
+    </aside>
+    <footer class="foot">
+        <p>All Rights are reserved <span id="yr"></span></p>
+    </footer>
+    <script>
+        var y= document.getElementById("yr");
+        y.innerText=new Date().getFullYear()
+    </script>
+
+</body>
+</html>
